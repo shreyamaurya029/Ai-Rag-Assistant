@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+
+# Env
+.env
+
+# Database
+db/
+
+# Uploaded PDFs
+docs/
